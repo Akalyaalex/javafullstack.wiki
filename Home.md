@@ -1,5 +1,5 @@
-Welcome to the javafullstack wiki!
-QN 1. JAVA PROGRAM TO PRINT SUM,MULTIPLY,SUBTRACT,DIVIDE,REMAINDER OF TWO NUMBERS
+
+//QN 1. JAVA PROGRAM TO PRINT SUM,MULTIPLY,SUBTRACT,DIVIDE,REMAINDER OF TWO NUMBERS
 import java.util.Scanner;
                  
 public class JavaProgram
@@ -28,6 +28,8 @@ public class JavaProgram
     
   }
 }
-//OUTPUT//
-****
-![QN1](QN1)
+//OUTPUT
+
+
+
+
