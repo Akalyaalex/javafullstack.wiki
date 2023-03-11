@@ -1,5 +1,6 @@
 
 //QN 1. JAVA PROGRAM TO PRINT SUM,MULTIPLY,SUBTRACT,DIVIDE,REMAINDER OF TWO NUMBERS
+//
 import java.util.Scanner;
                  
 public class JavaProgram
@@ -28,7 +29,11 @@ public class JavaProgram
     
   }
 }
+//
 //OUTPUT
+![Uploading image.png…]()
+//
+
 
 
 
